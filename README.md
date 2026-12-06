@@ -47,10 +47,6 @@ For **Group 164**, allocated project is **IT helpdesk triage assistant** under *
 
 ---
 
-Here is a cleaner, more readable Markdown layout for the five use cases—using structured scenario blocks so multi-turn inputs, system actions, expected responses, and success criteria don't get cramped inside narrow table columns.
-
----
-
 ### Use Cases: Conversational IT Helpdesk Triage Assistant
 
 #### `UC-01` · Multi-Turn Slot Filling & Fix History
